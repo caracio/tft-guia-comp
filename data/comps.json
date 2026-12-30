@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T16:54:07+00:00",
+ "fetched_at": "2026-12-30T18:22:02+00:00",
  "source": {
   "site": "MetaTFT",
   "attribution": "Data by MetaTFT (https://www.metatft.com/comps)",
@@ -15,8 +15,8 @@
  "patch": null,
  "cluster_id": 432,
  "queue_id": 1100,
- "total_games": 1120106,
- "source_updated_at": "2026-12-29T16:53:11+00:00",
+ "total_games": 1347270,
+ "source_updated_at": "2026-12-30T18:20:46+00:00",
  "not_provided_by_source": [
   "patch label",
   "top4Rate",
@@ -34,14 +34,23 @@
    "id": "432002",
    "name": "Renegade Qiyana",
    "tier": "S",
-   "avgPlacement": 4.012,
-   "playRate": 6.76,
-   "games": 75772,
+   "avgPlacement": 3.994,
+   "playRate": 6.79,
+   "games": 91502,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
    "difficulty": "Medium",
    "units": [
+    {
+     "name": "Aurora",
+     "id": "DA_Aurora19",
+     "cost": 4,
+     "stars": 2,
+     "items": [],
+     "carry": false,
+     "img": "https://cdn.metatft.com/file/metatft/champions/da_aurora19.png"
+    },
     {
      "name": "Ekko",
      "id": "DA_Ekko19",
@@ -145,7 +154,7 @@
     },
     {
      "name": "Renegade",
-     "count": 2,
+     "count": 3,
      "img": "https://cdn.metatft.com/file/metatft/traits/da_renegade19.png"
     },
     {
@@ -156,6 +165,7 @@
    ],
    "images": {
     "units": {
+     "Aurora": "https://cdn.metatft.com/file/metatft/champions/da_aurora19.png",
      "Ekko": "https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
      "Evelynn": "https://cdn.metatft.com/file/metatft/champions/da_evelynn19.png",
      "Gragas": "https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
@@ -163,7 +173,6 @@
      "K'Sante": "https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
      "Kennen": "https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
      "Qiyana": "https://cdn.metatft.com/file/metatft/champions/da_qiyana19.png",
-     "Aurora": "https://cdn.metatft.com/file/metatft/champions/da_aurora19.png",
      "Lillia": "https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
      "Pyke": "https://cdn.metatft.com/file/metatft/champions/da_pyke19.png",
      "Rell": "https://cdn.metatft.com/file/metatft/champions/da_rell19.png"
@@ -433,7 +442,7 @@
       null
      ],
      [
-      null,
+      "Aurora",
       null,
       null,
       null,
@@ -443,6 +452,7 @@
      ]
     ],
     "cells": {
+     "cell_1": "Aurora",
      "cell_15": "Graves",
      "cell_22": "Qiyana",
      "cell_23": "Gragas",
@@ -456,28 +466,28 @@
     "levels": {
      "5": {
       "stage": "3-1",
-      "games": 11131,
-      "avgRerolls": 0.2
+      "games": 17570,
+      "avgRerolls": 0.3
      },
      "6": {
       "stage": "3-2",
-      "games": 10740,
-      "avgRerolls": 38.5
+      "games": 16949,
+      "avgRerolls": 38.6
      },
      "7": {
       "stage": "4-5",
-      "games": 10781,
-      "avgRerolls": 26.3
+      "games": 17004,
+      "avgRerolls": 26.4
      },
      "8": {
       "stage": "5-6",
-      "games": 7387,
-      "avgRerolls": 9.8
+      "games": 11721,
+      "avgRerolls": 10.2
      },
      "9": {
       "stage": "6-5",
-      "games": 1873,
-      "avgRerolls": 9.9
+      "games": 2962,
+      "avgRerolls": 9.4
      }
     },
     "rollLevel": "6",
@@ -485,9 +495,9 @@
      "10": 4.2,
      "5": 0.0,
      "6": 4.4,
-     "7": 36.4,
-     "8": 36.3,
-     "9": 18.6
+     "7": 36.1,
+     "8": 36.4,
+     "9": 18.8
     },
     "style": "lvl 6"
    },
@@ -497,7 +507,7 @@
      "id": "DA_HandOfJustice",
      "img": "https://cdn.metatft.com/file/metatft/items/da_handofjustice.png",
      "perGame": 1.55,
-     "avgPlacement": 3.8635,
+     "avgPlacement": 3.8453,
      "bestOn": [
       "Qiyana",
       "Evelynn"
@@ -508,7 +518,7 @@
      "id": "DA_EdgeOfNight",
      "img": "https://cdn.metatft.com/file/metatft/items/da_edgeofnight.png",
      "perGame": 1.02,
-     "avgPlacement": 3.8888,
+     "avgPlacement": 3.8714,
      "bestOn": [
       "Qiyana",
       "Graves"
@@ -519,7 +529,7 @@
      "id": "DA_Evenshroud",
      "img": "https://cdn.metatft.com/file/metatft/items/da_evenshroud.png",
      "perGame": 0.61,
-     "avgPlacement": 3.7072,
+     "avgPlacement": 3.6953,
      "bestOn": [
       "Gragas",
       "Ekko"
@@ -529,8 +539,19 @@
      "name": "Nashor's Tooth",
      "id": "DA_NashorsTooth",
      "img": "https://cdn.metatft.com/file/metatft/items/da_nashorstooth.png",
-     "perGame": 0.56,
-     "avgPlacement": 3.6027,
+     "perGame": 0.57,
+     "avgPlacement": 3.5843,
+     "bestOn": [
+      "Evelynn",
+      "Aurora"
+     ]
+    },
+    {
+     "name": "Rabadon's Deathcap",
+     "id": "DA_RabadonsDeathcap",
+     "img": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap.png",
+     "perGame": 0.52,
+     "avgPlacement": 3.8085,
      "bestOn": [
       "Evelynn",
       "Aurora"
@@ -541,21 +562,10 @@
      "id": "DA_GargoyleStoneplate",
      "img": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png",
      "perGame": 0.52,
-     "avgPlacement": 3.947,
+     "avgPlacement": 3.9346,
      "bestOn": [
       "Gragas",
       "Ekko"
-     ]
-    },
-    {
-     "name": "Rabadon's Deathcap",
-     "id": "DA_RabadonsDeathcap",
-     "img": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap.png",
-     "perGame": 0.52,
-     "avgPlacement": 3.8109,
-     "bestOn": [
-      "Evelynn",
-      "Aurora"
      ]
     },
     {
@@ -563,7 +573,7 @@
      "id": "DA_JeweledGauntlet",
      "img": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png",
      "perGame": 0.41,
-     "avgPlacement": 3.782,
+     "avgPlacement": 3.7537,
      "bestOn": [
       "Evelynn",
       "Aurora"
@@ -573,8 +583,8 @@
      "name": "Striker's Flail",
      "id": "DA_StrikersFlail",
      "img": "https://cdn.metatft.com/file/metatft/items/da_strikersflail.png",
-     "perGame": 0.37,
-     "avgPlacement": 3.4616,
+     "perGame": 0.38,
+     "avgPlacement": 3.4667,
      "bestOn": [
       "Evelynn",
       "Qiyana"
@@ -585,7 +595,7 @@
      "id": "DA_SunfireCape",
      "img": "https://cdn.metatft.com/file/metatft/items/da_sunfirecape.png",
      "perGame": 0.36,
-     "avgPlacement": 3.5884,
+     "avgPlacement": 3.5729,
      "bestOn": [
       "Gragas",
       "Ekko"
@@ -596,7 +606,7 @@
      "id": "DA_Deathblade",
      "img": "https://cdn.metatft.com/file/metatft/items/da_deathblade.png",
      "perGame": 0.3,
-     "avgPlacement": 3.8525,
+     "avgPlacement": 3.8258,
      "bestOn": [
       "Qiyana",
       "Graves"
@@ -614,7 +624,7 @@
      "name": "Giant's Belt",
      "id": "DA_Component_GiantsBelt",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_giantsbelt.png",
-     "perGame": 2.96
+     "perGame": 2.97
     },
     {
      "name": "Tear Of The Goddess",
@@ -632,19 +642,19 @@
      "name": "Chain Vest",
      "id": "DA_Component_ChainVest",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_chainvest.png",
-     "perGame": 2.68
+     "perGame": 2.69
     },
     {
      "name": "Needlessly Large Rod",
      "id": "DA_Component_NeedlesslyLargeRod",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_needlesslylargerod.png",
-     "perGame": 2.53
+     "perGame": 2.54
     },
     {
      "name": "Negatron Cloak",
      "id": "DA_Component_NegatronCloak",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_negatroncloak.png",
-     "perGame": 1.99
+     "perGame": 2.0
     },
     {
      "name": "Recurve Bow",
@@ -695,13 +705,18 @@
     },
     {
      "day": "2026-12-28",
-     "avgPlacement": 3.9884,
-     "games": 27604
+     "avgPlacement": 3.9886,
+     "games": 27606
     },
     {
      "day": "2026-12-29",
-     "avgPlacement": 4.005,
-     "games": 24196
+     "avgPlacement": 4.0123,
+     "games": 32393
+    },
+    {
+     "day": "2026-12-30",
+     "avgPlacement": 3.9597,
+     "games": 26743
     }
    ]
   },
@@ -709,9 +724,9 @@
    "id": "432006",
    "name": "Trickshot Draven Kai'Sa",
    "tier": "S",
-   "avgPlacement": 4.239,
+   "avgPlacement": 4.211,
    "playRate": 6.67,
-   "games": 74689,
+   "games": 89882,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
@@ -929,6 +944,7 @@
      "Talisman of Ascension": "https://cdn.metatft.com/file/metatft/items/da_item_artifact_talismanofascension.png",
      "Jazz Emblem": "https://cdn.metatft.com/file/metatft/items/da_jazz19_emblem.png",
      "Jeweled Gauntlet": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png",
+     "Radiant Jeweled Gauntlet": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntletradiant.png",
      "Juggernaut Emblem": "https://cdn.metatft.com/file/metatft/items/da_juggernaut19_emblem.png",
      "K/DA Emblem": "https://cdn.metatft.com/file/metatft/items/da_kda19_emblem.png",
      "Kraken's Fury": "https://cdn.metatft.com/file/metatft/items/da_krakensfury.png",
@@ -940,6 +956,7 @@
      "Radiant Morellonomicon": "https://cdn.metatft.com/file/metatft/items/da_morellonomiconradiant.png",
      "Slayer Emblem": "https://cdn.metatft.com/file/metatft/items/da_mosher19_emblem.png",
      "Nashor's Tooth": "https://cdn.metatft.com/file/metatft/items/da_nashorstooth.png",
+     "Radiant Nashor's Tooth": "https://cdn.metatft.com/file/metatft/items/da_nashorstoothradiant.png",
      "Beach Pop Emblem": "https://cdn.metatft.com/file/metatft/items/da_oceansong19_emblem.png",
      "Pentakill Emblem": "https://cdn.metatft.com/file/metatft/items/da_pentakill19_emblem.png",
      "Protector's Vow": "https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png",
@@ -1127,37 +1144,37 @@
     "levels": {
      "5": {
       "stage": "2-6",
-      "games": 8484,
+      "games": 13426,
       "avgRerolls": 0.1
      },
      "6": {
       "stage": "3-2",
-      "games": 8708,
+      "games": 13773,
       "avgRerolls": 0.5
      },
      "7": {
       "stage": "3-5",
-      "games": 8725,
+      "games": 13801,
       "avgRerolls": 50.1
      },
      "8": {
       "stage": "5-6",
-      "games": 5246,
-      "avgRerolls": 12.2
+      "games": 8311,
+      "avgRerolls": 12.6
      },
      "9": {
       "stage": "6-5",
-      "games": 1373,
-      "avgRerolls": 8.0
+      "games": 2147,
+      "avgRerolls": 8.5
      }
     },
     "rollLevel": "7",
     "finalLevelPct": {
      "10": 1.7,
      "6": 0.1,
-     "7": 46.3,
-     "8": 35.9,
-     "9": 16.0
+     "7": 46.0,
+     "8": 36.0,
+     "9": 16.2
     },
     "style": "lvl 7"
    },
@@ -1166,8 +1183,8 @@
      "name": "Guinsoo's Rageblade",
      "id": "DA_GuinsoosRageblade",
      "img": "https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png",
-     "perGame": 1.07,
-     "avgPlacement": 4.0185,
+     "perGame": 1.08,
+     "avgPlacement": 4.0013,
      "bestOn": [
       "Kai'Sa",
       "Vayne"
@@ -1178,7 +1195,7 @@
      "id": "DA_InfinityEdge",
      "img": "https://cdn.metatft.com/file/metatft/items/da_infinityedge.png",
      "perGame": 0.97,
-     "avgPlacement": 4.1266,
+     "avgPlacement": 4.0972,
      "bestOn": [
       "Draven",
       "Kai'Sa"
@@ -1189,7 +1206,7 @@
      "id": "DA_GargoyleStoneplate",
      "img": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png",
      "perGame": 0.96,
-     "avgPlacement": 4.0466,
+     "avgPlacement": 4.0191,
      "bestOn": [
       "Braum",
       "Swain"
@@ -1200,7 +1217,7 @@
      "id": "DA_SpearOfShojin",
      "img": "https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png",
      "perGame": 0.74,
-     "avgPlacement": 4.1515,
+     "avgPlacement": 4.1291,
      "bestOn": [
       "Draven",
       "Twisted Fate"
@@ -1211,7 +1228,7 @@
      "id": "DA_LastWhisper",
      "img": "https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png",
      "perGame": 0.68,
-     "avgPlacement": 4.008,
+     "avgPlacement": 3.9799,
      "bestOn": [
       "Kai'Sa",
       "Draven"
@@ -1222,7 +1239,18 @@
      "id": "DA_SpiritVisage",
      "img": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png",
      "perGame": 0.62,
-     "avgPlacement": 3.9231,
+     "avgPlacement": 3.8921,
+     "bestOn": [
+      "Braum",
+      "Swain"
+     ]
+    },
+    {
+     "name": "Crownguard",
+     "id": "DA_Crownguard",
+     "img": "https://cdn.metatft.com/file/metatft/items/da_crownguard.png",
+     "perGame": 0.51,
+     "avgPlacement": 3.8977,
      "bestOn": [
       "Braum",
       "Swain"
@@ -1233,29 +1261,18 @@
      "id": "DA_KrakensFury",
      "img": "https://cdn.metatft.com/file/metatft/items/da_krakensfury.png",
      "perGame": 0.51,
-     "avgPlacement": 3.8993,
+     "avgPlacement": 3.8733,
      "bestOn": [
       "Kai'Sa",
       "Vayne"
      ]
     },
     {
-     "name": "Crownguard",
-     "id": "DA_Crownguard",
-     "img": "https://cdn.metatft.com/file/metatft/items/da_crownguard.png",
-     "perGame": 0.51,
-     "avgPlacement": 3.9261,
-     "bestOn": [
-      "Braum",
-      "Swain"
-     ]
-    },
-    {
      "name": "Warmog's Armor",
      "id": "DA_WarmogsArmor",
      "img": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png",
-     "perGame": 0.43,
-     "avgPlacement": 3.8455,
+     "perGame": 0.44,
+     "avgPlacement": 3.8105,
      "bestOn": [
       "Braum",
       "Swain"
@@ -1266,7 +1283,7 @@
      "id": "DA_ProtectorsVow",
      "img": "https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png",
      "perGame": 0.42,
-     "avgPlacement": 3.835,
+     "avgPlacement": 3.8017,
      "bestOn": [
       "Braum",
       "Swain"
@@ -1278,7 +1295,7 @@
      "name": "Recurve Bow",
      "id": "DA_Component_RecurveBow",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_recurvebow.png",
-     "perGame": 3.08
+     "perGame": 3.09
     },
     {
      "name": "B.F. Sword",
@@ -1290,13 +1307,13 @@
      "name": "Giant's Belt",
      "id": "DA_Component_GiantsBelt",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_giantsbelt.png",
-     "perGame": 2.83
+     "perGame": 2.84
     },
     {
      "name": "Sparring Gloves",
      "id": "DA_Component_SparringGloves",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_sparringgloves.png",
-     "perGame": 2.63
+     "perGame": 2.64
     },
     {
      "name": "Chain Vest",
@@ -1366,12 +1383,17 @@
     {
      "day": "2026-12-28",
      "avgPlacement": 4.2325,
-     "games": 27298
+     "games": 27299
     },
     {
      "day": "2026-12-29",
-     "avgPlacement": 4.2098,
-     "games": 23460
+     "avgPlacement": 4.197,
+     "games": 31863
+    },
+    {
+     "day": "2026-12-30",
+     "avgPlacement": 4.1953,
+     "games": 25868
     }
    ]
   },
@@ -1379,9 +1401,9 @@
    "id": "432009",
    "name": "Bodyguard Jax",
    "tier": "A",
-   "avgPlacement": 4.271,
-   "playRate": 6.61,
-   "games": 73994,
+   "avgPlacement": 4.265,
+   "playRate": 6.52,
+   "games": 87859,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
@@ -1801,36 +1823,36 @@
     "levels": {
      "5": {
       "stage": "3-1",
-      "games": 9060,
-      "avgRerolls": 5.6
+      "games": 14098,
+      "avgRerolls": 5.2
      },
      "6": {
       "stage": "3-3",
-      "games": 8666,
-      "avgRerolls": 42.8
+      "games": 13484,
+      "avgRerolls": 42.2
      },
      "7": {
       "stage": "5-1",
-      "games": 8345,
-      "avgRerolls": 6.0
+      "games": 12999,
+      "avgRerolls": 5.9
      },
      "8": {
       "stage": "5-5",
-      "games": 6093,
-      "avgRerolls": 10.0
+      "games": 9523,
+      "avgRerolls": 9.6
      },
      "9": {
       "stage": "6-2",
-      "games": 3502,
-      "avgRerolls": 11.3
+      "games": 5422,
+      "avgRerolls": 11.5
      }
     },
     "rollLevel": "6",
     "finalLevelPct": {
-     "10": 2.3,
+     "10": 2.2,
      "5": 0.2,
-     "6": 12.4,
-     "7": 24.8,
+     "6": 12.3,
+     "7": 24.9,
      "8": 33.8,
      "9": 26.6
     },
@@ -1842,7 +1864,7 @@
      "id": "DA_SpearOfShojin",
      "img": "https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png",
      "perGame": 1.22,
-     "avgPlacement": 4.0897,
+     "avgPlacement": 4.0835,
      "bestOn": [
       "Jax",
       "Seraphine Indie"
@@ -1853,7 +1875,7 @@
      "id": "DA_TitansResolve",
      "img": "https://cdn.metatft.com/file/metatft/items/da_titansresolve.png",
      "perGame": 1.09,
-     "avgPlacement": 4.0753,
+     "avgPlacement": 4.0653,
      "bestOn": [
       "Jax",
       "Nasus"
@@ -1864,7 +1886,7 @@
      "id": "DA_Bloodthirster",
      "img": "https://cdn.metatft.com/file/metatft/items/da_bloodthirster.png",
      "perGame": 0.97,
-     "avgPlacement": 4.0918,
+     "avgPlacement": 4.0852,
      "bestOn": [
       "Jax",
       "Vi"
@@ -1875,7 +1897,7 @@
      "id": "DA_Morellonomicon",
      "img": "https://cdn.metatft.com/file/metatft/items/da_morellonomicon.png",
      "perGame": 0.76,
-     "avgPlacement": 4.1206,
+     "avgPlacement": 4.1195,
      "bestOn": [
       "Seraphine Indie",
       "Vladimir"
@@ -1886,7 +1908,7 @@
      "id": "DA_VoidStaff",
      "img": "https://cdn.metatft.com/file/metatft/items/da_voidstaff.png",
      "perGame": 0.66,
-     "avgPlacement": 3.9801,
+     "avgPlacement": 3.9808,
      "bestOn": [
       "Seraphine Indie",
       "Vladimir"
@@ -1897,7 +1919,7 @@
      "id": "DA_ThiefsGloves",
      "img": "https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png",
      "perGame": 0.52,
-     "avgPlacement": 3.8972,
+     "avgPlacement": 3.8889,
      "bestOn": [
       "Lillia",
       "Kennen"
@@ -1908,7 +1930,7 @@
      "id": "DA_SpiritVisage",
      "img": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png",
      "perGame": 0.51,
-     "avgPlacement": 3.9045,
+     "avgPlacement": 3.8901,
      "bestOn": [
       "Nasus",
       "Leona"
@@ -1919,7 +1941,7 @@
      "id": "DA_WarmogsArmor",
      "img": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png",
      "perGame": 0.48,
-     "avgPlacement": 3.9594,
+     "avgPlacement": 3.9523,
      "bestOn": [
       "Nasus",
       "Leona"
@@ -1930,7 +1952,7 @@
      "id": "DA_Crownguard",
      "img": "https://cdn.metatft.com/file/metatft/items/da_crownguard.png",
      "perGame": 0.46,
-     "avgPlacement": 3.8226,
+     "avgPlacement": 3.8182,
      "bestOn": [
       "Nasus",
       "Leona"
@@ -1940,8 +1962,8 @@
      "name": "Gargoyle Stoneplate",
      "id": "DA_GargoyleStoneplate",
      "img": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png",
-     "perGame": 0.37,
-     "avgPlacement": 4.1378,
+     "perGame": 0.38,
+     "avgPlacement": 4.1358,
      "bestOn": [
       "Nasus",
       "Leona"
@@ -1959,7 +1981,7 @@
      "name": "Chain Vest",
      "id": "DA_Component_ChainVest",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_chainvest.png",
-     "perGame": 3.01
+     "perGame": 3.02
     },
     {
      "name": "B.F. Sword",
@@ -2044,12 +2066,17 @@
     {
      "day": "2026-12-28",
      "avgPlacement": 4.2808,
-     "games": 27082
+     "games": 27083
     },
     {
      "day": "2026-12-29",
-     "avgPlacement": 4.2618,
-     "games": 23484
+     "avgPlacement": 4.2753,
+     "games": 31436
+    },
+    {
+     "day": "2026-12-30",
+     "avgPlacement": 4.2396,
+     "games": 24772
     }
    ]
   },
@@ -2057,9 +2084,9 @@
    "id": "432001",
    "name": "Pentakill Mordekaiser Garen",
    "tier": "A",
-   "avgPlacement": 4.282,
-   "playRate": 2.12,
-   "games": 23776,
+   "avgPlacement": 4.268,
+   "playRate": 2.11,
+   "games": 28462,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
@@ -2115,9 +2142,9 @@
      "cost": 5,
      "stars": 1,
      "items": [
+      "Hand Of Justice",
       "Jeweled Gauntlet",
-      "Pentakill Emblem",
-      "Striker's Flail"
+      "Pentakill Emblem"
      ],
      "carry": true,
      "img": "https://cdn.metatft.com/file/metatft/champions/da_nidalee19.png"
@@ -2155,8 +2182,8 @@
      "cost": 4,
      "stars": 2,
      "items": [
-      "Bramble Vest",
       "Gargoyle Stoneplate",
+      "Protector's Vow",
       "Warmog's Armor"
      ],
      "carry": true,
@@ -2216,7 +2243,6 @@
      "Rell": "https://cdn.metatft.com/file/metatft/champions/da_rell19.png",
      "Viego": "https://cdn.metatft.com/file/metatft/champions/da_viego19.png",
      "Yorick": "https://cdn.metatft.com/file/metatft/champions/da_yorick19.png",
-     "Ahri": "https://cdn.metatft.com/file/metatft/champions/da_19_ahri.png",
      "Annie": "https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
      "Gnar": "https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
      "Kayle": "https://cdn.metatft.com/file/metatft/champions/da_kayle19.png",
@@ -2282,6 +2308,7 @@
      "Deathblade": "https://cdn.metatft.com/file/metatft/items/da_deathblade.png",
      "Rock Emblem": "https://cdn.metatft.com/file/metatft/items/da_demonvision19_emblem.png",
      "Dragon's Claw": "https://cdn.metatft.com/file/metatft/items/da_dragonsclaw.png",
+     "Radiant Dragon's Claw": "https://cdn.metatft.com/file/metatft/items/da_dragonsclawradiant.png",
      "Edge of Night": "https://cdn.metatft.com/file/metatft/items/da_edgeofnight.png",
      "Radiant Edge of Night": "https://cdn.metatft.com/file/metatft/items/da_edgeofnightradiant.png",
      "Evenshroud": "https://cdn.metatft.com/file/metatft/items/da_evenshroud.png",
@@ -2406,6 +2433,15 @@
     ]
    },
    "boardsByLevel": {
+    "7": [
+     "Garen",
+     "Karthus",
+     "Mel",
+     "Mordekaiser",
+     "Olaf",
+     "Viego",
+     "Yorick"
+    ],
     "8": [
      "Garen",
      "Karthus",
@@ -2428,9 +2464,9 @@
      "Yorick"
     ],
     "10": [
-     "Ahri",
      "Garen",
      "Karthus",
+     "Kayle",
      "Mel",
      "Mordekaiser",
      "Nidalee",
@@ -2508,42 +2544,42 @@
     "levels": {
      "5": {
       "stage": "2-5",
-      "games": 2758,
+      "games": 4399,
       "avgRerolls": 0.2
      },
      "6": {
       "stage": "3-2",
-      "games": 2812,
+      "games": 4472,
       "avgRerolls": 0.5
      },
      "7": {
       "stage": "3-5",
-      "games": 2808,
-      "avgRerolls": 1.8
+      "games": 4476,
+      "avgRerolls": 1.7
      },
      "8": {
       "stage": "4-2",
-      "games": 2839,
-      "avgRerolls": 13.1
+      "games": 4532,
+      "avgRerolls": 13.6
      },
      "9": {
       "stage": "5-2",
-      "games": 2585,
-      "avgRerolls": 18.5
+      "games": 4134,
+      "avgRerolls": 19.0
      },
      "10": {
       "stage": "7-1",
-      "games": 76,
-      "avgRerolls": 9.0
+      "games": 127,
+      "avgRerolls": 8.8
      }
     },
     "rollLevel": "9",
     "finalLevelPct": {
-     "10": 15.3,
-     "6": 0.1,
-     "7": 0.3,
-     "8": 22.9,
-     "9": 61.4
+     "10": 15.6,
+     "6": 0.0,
+     "7": 0.2,
+     "8": 22.4,
+     "9": 61.8
     },
     "style": "Fast 9"
    },
@@ -2553,7 +2589,7 @@
      "id": "DA_GuinsoosRageblade",
      "img": "https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png",
      "perGame": 1.03,
-     "avgPlacement": 4.1998,
+     "avgPlacement": 4.184,
      "bestOn": [
       "Mordekaiser",
       "Kayle"
@@ -2564,7 +2600,7 @@
      "id": "DA_EdgeOfNight",
      "img": "https://cdn.metatft.com/file/metatft/items/da_edgeofnight.png",
      "perGame": 0.81,
-     "avgPlacement": 4.1493,
+     "avgPlacement": 4.128,
      "bestOn": [
       "Mordekaiser",
       "Nidalee"
@@ -2574,8 +2610,8 @@
      "name": "Gargoyle Stoneplate",
      "id": "DA_GargoyleStoneplate",
      "img": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png",
-     "perGame": 0.78,
-     "avgPlacement": 4.1275,
+     "perGame": 0.77,
+     "avgPlacement": 4.1284,
      "bestOn": [
       "Yorick",
       "Garen"
@@ -2586,7 +2622,7 @@
      "id": "DA_SpiritVisage",
      "img": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png",
      "perGame": 0.6,
-     "avgPlacement": 4.1455,
+     "avgPlacement": 4.146,
      "bestOn": [
       "Yorick",
       "Garen"
@@ -2597,7 +2633,7 @@
      "id": "DA_VoidStaff",
      "img": "https://cdn.metatft.com/file/metatft/items/da_voidstaff.png",
      "perGame": 0.55,
-     "avgPlacement": 3.9375,
+     "avgPlacement": 3.9168,
      "bestOn": [
       "Mel",
       "Nidalee"
@@ -2608,10 +2644,21 @@
      "id": "DA_Bloodthirster",
      "img": "https://cdn.metatft.com/file/metatft/items/da_bloodthirster.png",
      "perGame": 0.48,
-     "avgPlacement": 4.1538,
+     "avgPlacement": 4.125,
      "bestOn": [
       "Mordekaiser",
       "Nidalee"
+     ]
+    },
+    {
+     "name": "Sterak's Gage",
+     "id": "DA_SteraksGage",
+     "img": "https://cdn.metatft.com/file/metatft/items/da_steraksgage.png",
+     "perGame": 0.48,
+     "avgPlacement": 4.0219,
+     "bestOn": [
+      "Garen",
+      "Yorick"
      ]
     },
     {
@@ -2619,29 +2666,18 @@
      "id": "DA_JeweledGauntlet",
      "img": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png",
      "perGame": 0.47,
-     "avgPlacement": 3.9876,
+     "avgPlacement": 3.987,
      "bestOn": [
       "Nidalee",
       "Mel"
      ]
     },
     {
-     "name": "Sterak's Gage",
-     "id": "DA_SteraksGage",
-     "img": "https://cdn.metatft.com/file/metatft/items/da_steraksgage.png",
-     "perGame": 0.46,
-     "avgPlacement": 4.0503,
-     "bestOn": [
-      "Garen",
-      "Yorick"
-     ]
-    },
-    {
      "name": "Thief's Gloves",
      "id": "DA_ThiefsGloves",
      "img": "https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png",
-     "perGame": 0.45,
-     "avgPlacement": 4.014,
+     "perGame": 0.46,
+     "avgPlacement": 4.0034,
      "bestOn": [
       "Viego",
       "Nidalee"
@@ -2651,8 +2687,8 @@
      "name": "Pentakill Emblem",
      "id": "DA_Pentakill19_Emblem",
      "img": "https://cdn.metatft.com/file/metatft/items/da_pentakill19_emblem.png",
-     "perGame": 0.44,
-     "avgPlacement": 4.0075,
+     "perGame": 0.45,
+     "avgPlacement": 4.0106,
      "bestOn": [
       "Nidalee",
       "Mel"
@@ -2676,25 +2712,25 @@
      "name": "B.F. Sword",
      "id": "DA_Component_BFSword",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_bfsword.png",
-     "perGame": 2.71
+     "perGame": 2.72
     },
     {
      "name": "Giant's Belt",
      "id": "DA_Component_GiantsBelt",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_giantsbelt.png",
-     "perGame": 2.63
+     "perGame": 2.65
     },
     {
      "name": "Recurve Bow",
      "id": "DA_Component_RecurveBow",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_recurvebow.png",
-     "perGame": 2.52
+     "perGame": 2.53
     },
     {
      "name": "Tear Of The Goddess",
      "id": "DA_Component_TearOfTheGoddess",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_tearofthegoddess.png",
-     "perGame": 2.4
+     "perGame": 2.41
     },
     {
      "name": "Negatron Cloak",
@@ -2706,19 +2742,19 @@
      "name": "Sparring Gloves",
      "id": "DA_Component_SparringGloves",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_sparringgloves.png",
-     "perGame": 2.12
+     "perGame": 2.13
     },
     {
      "name": "Spatula",
      "id": "DA_Component_Spatula",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_spatula.png",
-     "perGame": 0.57
+     "perGame": 0.58
     },
     {
      "name": "Frying Pan",
      "id": "DA_Component_FryingPan",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_fryingpan.png",
-     "perGame": 0.26
+     "perGame": 0.27
     }
    ],
    "firstCarousel": null,
@@ -2747,8 +2783,13 @@
     },
     {
      "day": "2026-12-29",
-     "avgPlacement": 4.264,
-     "games": 7791
+     "avgPlacement": 4.2794,
+     "games": 10111
+    },
+    {
+     "day": "2026-12-30",
+     "avgPlacement": 4.2281,
+     "games": 8401
     }
    ]
   },
@@ -2756,9 +2797,9 @@
    "id": "432012",
    "name": "Swiftstriker Kayle",
    "tier": "A",
-   "avgPlacement": 4.325,
-   "playRate": 6.4,
-   "games": 71650,
+   "avgPlacement": 4.328,
+   "playRate": 6.3,
+   "games": 84863,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
@@ -2769,8 +2810,12 @@
      "id": "DA_Bard19",
      "cost": 3,
      "stars": 2,
-     "items": [],
-     "carry": false,
+     "items": [
+      "Red Buff",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "carry": true,
      "img": "https://cdn.metatft.com/file/metatft/champions/da_bard19.png"
     },
     {
@@ -2790,7 +2835,7 @@
      "items": [
       "Guinsoo's Rageblade",
       "Jeweled Gauntlet",
-      "Striker's Flail"
+      "Slayer Emblem"
      ],
      "carry": true,
      "img": "https://cdn.metatft.com/file/metatft/champions/da_kayle19.png"
@@ -2813,12 +2858,8 @@
      "id": "DA_Mel19",
      "cost": 4,
      "stars": 2,
-     "items": [
-      "Blue Buff",
-      "Morellonomicon",
-      "Void Staff"
-     ],
-     "carry": true,
+     "items": [],
+     "carry": false,
      "img": "https://cdn.metatft.com/file/metatft/champions/da_mel19.png"
     },
     {
@@ -2920,7 +2961,6 @@
      "Gnar": "https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
      "Karthus": "https://cdn.metatft.com/file/metatft/champions/da_karthus19.png",
      "Kobuko": "https://cdn.metatft.com/file/metatft/champions/da_kobuko19.png",
-     "Yone": "https://cdn.metatft.com/file/metatft/champions/da_yone19.png",
      "Yunara": "https://cdn.metatft.com/file/metatft/champions/da_yunara19.png",
      "Zeri": "https://cdn.metatft.com/file/metatft/champions/da_zeri19.png",
      "Ziggs": "https://cdn.metatft.com/file/metatft/champions/da_ziggs19.png"
@@ -2990,6 +3030,7 @@
      "Edge of Night": "https://cdn.metatft.com/file/metatft/items/da_edgeofnight.png",
      "Radiant Edge of Night": "https://cdn.metatft.com/file/metatft/items/da_edgeofnightradiant.png",
      "Evenshroud": "https://cdn.metatft.com/file/metatft/items/da_evenshroud.png",
+     "Radiant Evenshroud": "https://cdn.metatft.com/file/metatft/items/da_evenshroudradiant.png",
      "Frontman Emblem": "https://cdn.metatft.com/file/metatft/items/da_frontman19_emblem.png",
      "Gargoyle Stoneplate": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png",
      "Radiant Gargoyle Stoneplate": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate_radiant.png",
@@ -3006,6 +3047,7 @@
      "Hitmaker Emblem": "https://cdn.metatft.com/file/metatft/items/da_hitmaker19_emblem.png",
      "IllBeats Emblem": "https://cdn.metatft.com/file/metatft/items/da_illbeats19_emblem.png",
      "Infinity Edge": "https://cdn.metatft.com/file/metatft/items/da_infinityedge.png",
+     "Radiant Infinity Edge": "https://cdn.metatft.com/file/metatft/items/da_infinityedgeradiant.png",
      "Ionic Spark": "https://cdn.metatft.com/file/metatft/items/da_ionicspark.png",
      "Ionic Spark Emblem": "https://cdn.metatft.com/file/metatft/items/da_ionicspark19_emblem.png",
      "Radiant Ionic Spark": "https://cdn.metatft.com/file/metatft/items/da_ionicsparkradiant.png",
@@ -3076,9 +3118,9 @@
     "augments": {}
    },
    "carries": [
+    "Bard",
     "Kayle",
     "Locke",
-    "Mel",
     "Yorick"
    ],
    "early": {
@@ -3155,19 +3197,6 @@
      "Swain",
      "Yorick",
      "Zeri"
-    ],
-    "11": [
-     "Bard",
-     "Galio",
-     "Kayle",
-     "Locke",
-     "Mel",
-     "Olaf",
-     "Smeech",
-     "Swain",
-     "Yone",
-     "Yorick",
-     "Zeri"
     ]
    },
    "positioning": {
@@ -3225,51 +3254,51 @@
     "levels": {
      "3": {
       "stage": "1-4",
-      "games": 488,
+      "games": 774,
       "avgRerolls": -0.0
      },
      "4": {
       "stage": "2-2",
-      "games": 8874,
+      "games": 13670,
       "avgRerolls": 0.1
      },
      "5": {
       "stage": "2-5",
-      "games": 9038,
+      "games": 13905,
       "avgRerolls": 0.1
      },
      "6": {
       "stage": "3-2",
-      "games": 9163,
+      "games": 14093,
       "avgRerolls": 0.1
      },
      "7": {
       "stage": "3-5",
-      "games": 9161,
+      "games": 14117,
       "avgRerolls": 0.4
      },
      "8": {
       "stage": "4-2",
-      "games": 9317,
-      "avgRerolls": 22.5
+      "games": 14358,
+      "avgRerolls": 22.7
      },
      "9": {
       "stage": "5-5",
-      "games": 6979,
-      "avgRerolls": 12.7
+      "games": 10806,
+      "avgRerolls": 13.2
      },
      "10": {
-      "stage": "6-6",
-      "games": 432,
-      "avgRerolls": 8.9
+      "stage": "7-1",
+      "games": 313,
+      "avgRerolls": 9.0
      }
     },
     "rollLevel": "8",
     "finalLevelPct": {
-     "10": 12.3,
+     "10": 12.1,
      "7": 0.1,
-     "8": 34.9,
-     "9": 52.8
+     "8": 34.5,
+     "9": 53.3
     },
     "style": "Fast 8"
    },
@@ -3279,7 +3308,7 @@
      "id": "DA_GargoyleStoneplate",
      "img": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png",
      "perGame": 1.07,
-     "avgPlacement": 4.2853,
+     "avgPlacement": 4.2924,
      "bestOn": [
       "Yorick",
       "Swain"
@@ -3290,7 +3319,7 @@
      "id": "DA_JeweledGauntlet",
      "img": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png",
      "perGame": 1.02,
-     "avgPlacement": 4.2059,
+     "avgPlacement": 4.2051,
      "bestOn": [
       "Kayle",
       "Locke"
@@ -3301,7 +3330,7 @@
      "id": "DA_VoidStaff",
      "img": "https://cdn.metatft.com/file/metatft/items/da_voidstaff.png",
      "perGame": 0.71,
-     "avgPlacement": 4.1182,
+     "avgPlacement": 4.1264,
      "bestOn": [
       "Bard",
       "Mel"
@@ -3311,8 +3340,8 @@
      "name": "Guinsoo's Rageblade",
      "id": "DA_GuinsoosRageblade",
      "img": "https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png",
-     "perGame": 0.71,
-     "avgPlacement": 4.2526,
+     "perGame": 0.7,
+     "avgPlacement": 4.246,
      "bestOn": [
       "Kayle",
       "Bard"
@@ -3322,8 +3351,8 @@
      "name": "Spirit Visage",
      "id": "DA_SpiritVisage",
      "img": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png",
-     "perGame": 0.57,
-     "avgPlacement": 4.2336,
+     "perGame": 0.56,
+     "avgPlacement": 4.2262,
      "bestOn": [
       "Yorick",
       "Swain"
@@ -3334,7 +3363,7 @@
      "id": "DA_StrikersFlail",
      "img": "https://cdn.metatft.com/file/metatft/items/da_strikersflail.png",
      "perGame": 0.46,
-     "avgPlacement": 4.1514,
+     "avgPlacement": 4.1478,
      "bestOn": [
       "Kayle",
       "Locke"
@@ -3345,21 +3374,10 @@
      "id": "DA_ThiefsGloves",
      "img": "https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png",
      "perGame": 0.43,
-     "avgPlacement": 4.0164,
+     "avgPlacement": 4.0006,
      "bestOn": [
       "Locke",
       "Swain"
-     ]
-    },
-    {
-     "name": "Red Buff",
-     "id": "DA_RedBuff",
-     "img": "https://cdn.metatft.com/file/metatft/items/da_redbuff.png",
-     "perGame": 0.42,
-     "avgPlacement": 4.2499,
-     "bestOn": [
-      "Kayle",
-      "Bard"
      ]
     },
     {
@@ -3367,10 +3385,21 @@
      "id": "DA_SpearOfShojin",
      "img": "https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png",
      "perGame": 0.42,
-     "avgPlacement": 4.0431,
+     "avgPlacement": 4.0535,
      "bestOn": [
       "Bard",
       "Mel"
+     ]
+    },
+    {
+     "name": "Red Buff",
+     "id": "DA_RedBuff",
+     "img": "https://cdn.metatft.com/file/metatft/items/da_redbuff.png",
+     "perGame": 0.42,
+     "avgPlacement": 4.2566,
+     "bestOn": [
+      "Kayle",
+      "Bard"
      ]
     },
     {
@@ -3378,7 +3407,7 @@
      "id": "DA_WarmogsArmor",
      "img": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png",
      "perGame": 0.41,
-     "avgPlacement": 4.1478,
+     "avgPlacement": 4.1485,
      "bestOn": [
       "Yorick",
       "Swain"
@@ -3390,7 +3419,7 @@
      "name": "Needlessly Large Rod",
      "id": "DA_Component_NeedlesslyLargeRod",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_needlesslylargerod.png",
-     "perGame": 3.55
+     "perGame": 3.54
     },
     {
      "name": "Recurve Bow",
@@ -3402,13 +3431,13 @@
      "name": "Sparring Gloves",
      "id": "DA_Component_SparringGloves",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_sparringgloves.png",
-     "perGame": 2.85
+     "perGame": 2.86
     },
     {
      "name": "Tear Of The Goddess",
      "id": "DA_Component_TearOfTheGoddess",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_tearofthegoddess.png",
-     "perGame": 2.77
+     "perGame": 2.76
     },
     {
      "name": "Giant's Belt",
@@ -3426,7 +3455,7 @@
      "name": "Negatron Cloak",
      "id": "DA_Component_NegatronCloak",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_negatroncloak.png",
-     "perGame": 2.07
+     "perGame": 2.08
     },
     {
      "name": "B.F. Sword",
@@ -3473,12 +3502,17 @@
     {
      "day": "2026-12-28",
      "avgPlacement": 4.3219,
-     "games": 26578
+     "games": 26579
     },
     {
      "day": "2026-12-29",
-     "avgPlacement": 4.3379,
-     "games": 21892
+     "avgPlacement": 4.3322,
+     "games": 30129
+    },
+    {
+     "day": "2026-12-30",
+     "avgPlacement": 4.3382,
+     "games": 23136
     }
    ]
   },
@@ -3486,9 +3520,9 @@
    "id": "432005",
    "name": "Prodigy Malzahar",
    "tier": "A",
-   "avgPlacement": 4.362,
-   "playRate": 1.22,
-   "games": 13652,
+   "avgPlacement": 4.346,
+   "playRate": 1.24,
+   "games": 16644,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
@@ -3514,7 +3548,7 @@
      "stars": 3,
      "items": [
       "Gargoyle Stoneplate",
-      "Titan's Resolve",
+      "Spirit Visage",
       "Prodigy Emblem"
      ],
      "carry": true,
@@ -3535,7 +3569,7 @@
      "cost": 3,
      "stars": 2,
      "items": [
-      "Dragon's Claw",
+      "Crownguard",
       "Gargoyle Stoneplate",
       "Spirit Visage"
      ],
@@ -3631,6 +3665,7 @@
      "Forbidden Idol": "https://cdn.metatft.com/file/metatft/items/da_artifact_forbiddenidol.png",
      "Gambler's Blade": "https://cdn.metatft.com/file/metatft/items/da_artifact_gamblersblade.png",
      "Gold Collector": "https://cdn.metatft.com/file/metatft/items/da_artifact_goldcollector.png",
+     "Hellfire Hatchet": "https://cdn.metatft.com/file/metatft/items/da_artifact_hellfirehatchet.png",
      "Horizon Focus": "https://cdn.metatft.com/file/metatft/items/da_artifact_horizonfocus.png",
      "Hullcrusher": "https://cdn.metatft.com/file/metatft/items/da_artifact_hullcrusher.png",
      "Infinity Force": "https://cdn.metatft.com/file/metatft/items/da_artifact_infinityforce.png",
@@ -3640,6 +3675,7 @@
      "Manazane": "https://cdn.metatft.com/file/metatft/items/da_artifact_manazane.png",
      "Mittens": "https://cdn.metatft.com/file/metatft/items/da_artifact_mittens.png",
      "Mogul's Mail": "https://cdn.metatft.com/file/metatft/items/da_artifact_mogulsmail.png",
+     "Flickerblades": "https://cdn.metatft.com/file/metatft/items/da_artifact_navoriflickerblade.png",
      "Seeker's Armguard": "https://cdn.metatft.com/file/metatft/items/da_artifact_seekersarmguard.png",
      "Silvermere Dawn": "https://cdn.metatft.com/file/metatft/items/da_artifact_silvermeredawn.png",
      "Statikk Shiv": "https://cdn.metatft.com/file/metatft/items/da_artifact_statikkshiv.png",
@@ -3728,6 +3764,7 @@
      "Thief's Gloves": "https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png",
      "Radiant Thief's Gloves": "https://cdn.metatft.com/file/metatft/items/da_thiefsglovesradiant.png",
      "Titan's Resolve": "https://cdn.metatft.com/file/metatft/items/da_titansresolve.png",
+     "Radiant Titan's Resolve": "https://cdn.metatft.com/file/metatft/items/da_titansresolve_radiant.png",
      "True Damage Emblem": "https://cdn.metatft.com/file/metatft/items/da_truedamage19_emblem.png",
      "Classical Emblem": "https://cdn.metatft.com/file/metatft/items/da_virtuosos19_emblem.png",
      "Void Staff": "https://cdn.metatft.com/file/metatft/items/da_voidstaff.png",
@@ -3882,37 +3919,37 @@
     "levels": {
      "5": {
       "stage": "3-1",
-      "games": 1568,
+      "games": 2497,
       "avgRerolls": 0.1
      },
      "6": {
       "stage": "3-2",
-      "games": 1490,
+      "games": 2377,
       "avgRerolls": 0.5
      },
      "7": {
       "stage": "3-6",
-      "games": 1498,
-      "avgRerolls": 40.8
+      "games": 2380,
+      "avgRerolls": 40.2
      },
      "8": {
       "stage": "5-6",
-      "games": 852,
-      "avgRerolls": 10.4
+      "games": 1371,
+      "avgRerolls": 10.3
      },
      "9": {
-      "stage": "6-6",
-      "games": 74,
-      "avgRerolls": 11.3
+      "stage": "6-5",
+      "games": 308,
+      "avgRerolls": 11.2
      }
     },
     "rollLevel": "7",
     "finalLevelPct": {
      "10": 1.4,
      "6": 0.1,
-     "7": 42.0,
-     "8": 38.4,
-     "9": 18.1
+     "7": 42.1,
+     "8": 38.2,
+     "9": 18.3
     },
     "style": "lvl 7"
    },
@@ -3921,8 +3958,8 @@
      "name": "Gargoyle Stoneplate",
      "id": "DA_GargoyleStoneplate",
      "img": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png",
-     "perGame": 1.16,
-     "avgPlacement": 4.3435,
+     "perGame": 1.17,
+     "avgPlacement": 4.3203,
      "bestOn": [
       "Amumu",
       "Ekko"
@@ -3933,7 +3970,7 @@
      "id": "DA_JeweledGauntlet",
      "img": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png",
      "perGame": 1.07,
-     "avgPlacement": 4.1821,
+     "avgPlacement": 4.1709,
      "bestOn": [
       "Malzahar",
       "Alune"
@@ -3944,7 +3981,7 @@
      "id": "DA_SpiritVisage",
      "img": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png",
      "perGame": 0.64,
-     "avgPlacement": 4.1405,
+     "avgPlacement": 4.1291,
      "bestOn": [
       "Amumu",
       "Ekko"
@@ -3955,7 +3992,7 @@
      "id": "TFT_Emblem_CHANGEME",
      "img": "https://cdn.metatft.com/file/metatft/items/tft_emblem_changeme.png",
      "perGame": 0.56,
-     "avgPlacement": 4.0509,
+     "avgPlacement": 4.0328,
      "bestOn": [
       "Amumu",
       "Baron Nashor"
@@ -3966,7 +4003,7 @@
      "id": "DA_StrikersFlail",
      "img": "https://cdn.metatft.com/file/metatft/items/da_strikersflail.png",
      "perGame": 0.54,
-     "avgPlacement": 4.0655,
+     "avgPlacement": 4.0575,
      "bestOn": [
       "Malzahar",
       "Alune"
@@ -3977,7 +4014,7 @@
      "id": "DA_RabadonsDeathcap",
      "img": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap.png",
      "perGame": 0.52,
-     "avgPlacement": 4.0738,
+     "avgPlacement": 4.0753,
      "bestOn": [
       "Malzahar",
       "Alune"
@@ -3987,8 +4024,8 @@
      "name": "Giant Slayer",
      "id": "DA_GiantSlayer",
      "img": "https://cdn.metatft.com/file/metatft/items/da_giantslayer.png",
-     "perGame": 0.5,
-     "avgPlacement": 4.0809,
+     "perGame": 0.49,
+     "avgPlacement": 4.0692,
      "bestOn": [
       "Malzahar",
       "Alune"
@@ -3999,7 +4036,7 @@
      "id": "DA_Morellonomicon",
      "img": "https://cdn.metatft.com/file/metatft/items/da_morellonomicon.png",
      "perGame": 0.44,
-     "avgPlacement": 4.1097,
+     "avgPlacement": 4.0897,
      "bestOn": [
       "Alune",
       "Malzahar"
@@ -4010,7 +4047,7 @@
      "id": "DA_HextechGunblade",
      "img": "https://cdn.metatft.com/file/metatft/items/da_hextechgunblade.png",
      "perGame": 0.4,
-     "avgPlacement": 4.0634,
+     "avgPlacement": 4.036,
      "bestOn": [
       "Malzahar",
       "Alune"
@@ -4021,7 +4058,7 @@
      "id": "DA_AdaptiveHelm",
      "img": "https://cdn.metatft.com/file/metatft/items/da_adaptivehelm.png",
      "perGame": 0.39,
-     "avgPlacement": 3.8885,
+     "avgPlacement": 3.8961,
      "bestOn": [
       "Amumu",
       "Alune"
@@ -4033,13 +4070,13 @@
      "name": "Needlessly Large Rod",
      "id": "DA_Component_NeedlesslyLargeRod",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_needlesslylargerod.png",
-     "perGame": 3.77
+     "perGame": 3.78
     },
     {
      "name": "Tear Of The Goddess",
      "id": "DA_Component_TearOfTheGoddess",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_tearofthegoddess.png",
-     "perGame": 3.17
+     "perGame": 3.16
     },
     {
      "name": "Giant's Belt",
@@ -4057,13 +4094,13 @@
      "name": "Chain Vest",
      "id": "DA_Component_ChainVest",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_chainvest.png",
-     "perGame": 2.44
+     "perGame": 2.46
     },
     {
      "name": "Negatron Cloak",
      "id": "DA_Component_NegatronCloak",
      "img": "https://cdn.metatft.com/file/metatft/items/da_component_negatroncloak.png",
-     "perGame": 2.07
+     "perGame": 2.08
     },
     {
      "name": "Recurve Bow",
@@ -4128,8 +4165,13 @@
     },
     {
      "day": "2026-12-29",
-     "avgPlacement": 4.3169,
-     "games": 4351
+     "avgPlacement": 4.3041,
+     "games": 5874
+    },
+    {
+     "day": "2026-12-30",
+     "avgPlacement": 4.3625,
+     "games": 4888
     }
    ]
   }
@@ -4139,9 +4181,9 @@
    "id": "432002",
    "name": "Renegade Qiyana",
    "tier": "S",
-   "avgPlacement": 4.012,
-   "playRate": 6.76,
-   "games": 75772,
+   "avgPlacement": 3.994,
+   "playRate": 6.79,
+   "games": 91502,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
@@ -4151,9 +4193,9 @@
    "id": "432006",
    "name": "Trickshot Draven Kai'Sa",
    "tier": "S",
-   "avgPlacement": 4.239,
+   "avgPlacement": 4.211,
    "playRate": 6.67,
-   "games": 74689,
+   "games": 89882,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
@@ -4163,9 +4205,9 @@
    "id": "432009",
    "name": "Bodyguard Jax",
    "tier": "A",
-   "avgPlacement": 4.271,
-   "playRate": 6.61,
-   "games": 73994,
+   "avgPlacement": 4.265,
+   "playRate": 6.52,
+   "games": 87859,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
@@ -4175,9 +4217,9 @@
    "id": "432001",
    "name": "Pentakill Mordekaiser Garen",
    "tier": "A",
-   "avgPlacement": 4.282,
-   "playRate": 2.12,
-   "games": 23776,
+   "avgPlacement": 4.268,
+   "playRate": 2.11,
+   "games": 28462,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
@@ -4187,9 +4229,9 @@
    "id": "432012",
    "name": "Swiftstriker Kayle",
    "tier": "A",
-   "avgPlacement": 4.325,
-   "playRate": 6.4,
-   "games": 71650,
+   "avgPlacement": 4.328,
+   "playRate": 6.3,
+   "games": 84863,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
@@ -4199,9 +4241,9 @@
    "id": "432005",
    "name": "Prodigy Malzahar",
    "tier": "A",
-   "avgPlacement": 4.362,
-   "playRate": 1.22,
-   "games": 13652,
+   "avgPlacement": 4.346,
+   "playRate": 1.24,
+   "games": 16644,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
@@ -4212,56 +4254,68 @@
    "name": "Ionic Spark Jinx",
    "tier": "A",
    "avgPlacement": 4.37,
-   "playRate": 5.53,
-   "games": 61981,
+   "playRate": 5.58,
+   "games": 75167,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
    "difficulty": "Easy"
   },
   {
-   "id": "432014",
-   "name": "Juggernaut Vayne",
-   "tier": "A",
-   "avgPlacement": 4.38,
-   "playRate": 6.41,
-   "games": 71766,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Fast 8",
-   "difficulty": "Medium"
-  },
-  {
    "id": "432045",
    "name": "Gu Feng Xayah Wukong",
    "tier": "A",
-   "avgPlacement": 4.399,
-   "playRate": 0.34,
-   "games": 3846,
+   "avgPlacement": 4.37,
+   "playRate": 0.36,
+   "games": 4880,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
    "difficulty": "Hard"
   },
   {
+   "id": "432014",
+   "name": "Juggernaut Vayne",
+   "tier": "A",
+   "avgPlacement": 4.379,
+   "playRate": 6.42,
+   "games": 86461,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Fast 8",
+   "difficulty": "Medium"
+  },
+  {
    "id": "432004",
    "name": "Juggernaut Ashe",
    "tier": "A",
    "avgPlacement": 4.401,
-   "playRate": 1.81,
-   "games": 20285,
+   "playRate": 1.75,
+   "games": 23566,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
    "difficulty": "Easy"
   },
   {
+   "id": "432007",
+   "name": "Slayer Viego",
+   "tier": "A",
+   "avgPlacement": 4.425,
+   "playRate": 0.83,
+   "games": 11190,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "lvl 7",
+   "difficulty": "Easy"
+  },
+  {
    "id": "432008",
    "name": "Trickshot Draven",
    "tier": "A",
-   "avgPlacement": 4.434,
-   "playRate": 0.57,
-   "games": 6330,
+   "avgPlacement": 4.459,
+   "playRate": 0.6,
+   "games": 8136,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
@@ -4271,33 +4325,33 @@
    "id": "432018",
    "name": "Gu Feng Xayah",
    "tier": "A",
-   "avgPlacement": 4.46,
-   "playRate": 2.03,
-   "games": 22687,
+   "avgPlacement": 4.477,
+   "playRate": 2.01,
+   "games": 27037,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
    "difficulty": "Easy"
   },
   {
-   "id": "432007",
-   "name": "Slayer Viego",
+   "id": "432015",
+   "name": "True Damage Senna",
    "tier": "A",
-   "avgPlacement": 4.469,
-   "playRate": 0.85,
-   "games": 9568,
+   "avgPlacement": 4.487,
+   "playRate": 2.02,
+   "games": 27177,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
-   "difficulty": "Easy"
+   "difficulty": "Medium"
   },
   {
    "id": "432003",
    "name": "Classical Thresh",
    "tier": "A",
-   "avgPlacement": 4.473,
-   "playRate": 5.55,
-   "games": 62178,
+   "avgPlacement": 4.492,
+   "playRate": 5.32,
+   "games": 71619,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
@@ -4307,9 +4361,9 @@
    "id": "432011",
    "name": "Jazz Jinx",
    "tier": "A",
-   "avgPlacement": 4.487,
-   "playRate": 4.71,
-   "games": 52794,
+   "avgPlacement": 4.492,
+   "playRate": 4.57,
+   "games": 61532,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
@@ -4319,117 +4373,93 @@
    "id": "432010",
    "name": "Trickshot Vayne",
    "tier": "A",
-   "avgPlacement": 4.49,
-   "playRate": 1.69,
-   "games": 18879,
+   "avgPlacement": 4.498,
+   "playRate": 1.54,
+   "games": 20722,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
-   "difficulty": "Medium"
+   "difficulty": "Easy"
   },
   {
-   "id": "432015",
-   "name": "True Damage Senna",
+   "id": "432022",
+   "name": "Heartsteel Sett",
    "tier": "B",
-   "avgPlacement": 4.511,
-   "playRate": 2.01,
-   "games": 22508,
+   "avgPlacement": 4.535,
+   "playRate": 0.11,
+   "games": 1432,
    "top4Rate": null,
    "winRate": null,
-   "levelling": "lvl 7",
-   "difficulty": "Medium"
+   "levelling": "lvl 5",
+   "difficulty": "Easy"
   },
   {
    "id": "432031",
-   "name": "Renegade Aurora",
+   "name": "Renegade Aurora Alistar",
    "tier": "B",
-   "avgPlacement": 4.524,
-   "playRate": 4.31,
-   "games": 48231,
+   "avgPlacement": 4.539,
+   "playRate": 4.28,
+   "games": 57608,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
    "difficulty": "Hard"
   },
   {
-   "id": "432013",
-   "name": "Jazz Ahri",
-   "tier": "B",
-   "avgPlacement": 4.56,
-   "playRate": 9.38,
-   "games": 105105,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Fast 8",
-   "difficulty": "Medium"
-  },
-  {
    "id": "432000",
    "name": "Beach Pop Zac",
    "tier": "B",
-   "avgPlacement": 4.561,
-   "playRate": 0.84,
-   "games": 9456,
+   "avgPlacement": 4.559,
+   "playRate": 0.82,
+   "games": 11063,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Fast 8",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432013",
+   "name": "Jazz Ahri",
+   "tier": "B",
+   "avgPlacement": 4.571,
+   "playRate": 9.34,
+   "games": 125877,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
    "difficulty": "Medium"
   },
   {
-   "id": "432022",
-   "name": "Heartsteel Sett",
+   "id": "432016",
+   "name": "Ionic Spark Elise",
    "tier": "B",
-   "avgPlacement": 4.564,
-   "playRate": 0.11,
-   "games": 1250,
+   "avgPlacement": 4.603,
+   "playRate": 0.08,
+   "games": 1018,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 5",
    "difficulty": "Easy"
-  },
-  {
-   "id": "432032",
-   "name": "Bodyguard Kennen",
-   "tier": "B",
-   "avgPlacement": 4.568,
-   "playRate": 0.12,
-   "games": 1380,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "lvl 5",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "432033",
-   "name": "Frontman Renekton",
-   "tier": "B",
-   "avgPlacement": 4.616,
-   "playRate": 0.13,
-   "games": 1494,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "lvl 6",
-   "difficulty": "Medium"
   },
   {
    "id": "432042",
    "name": "Choreographer Ahri",
    "tier": "B",
-   "avgPlacement": 4.617,
-   "playRate": 0.92,
-   "games": 10357,
+   "avgPlacement": 4.641,
+   "playRate": 0.9,
+   "games": 12192,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
    "difficulty": "Hard"
   },
   {
-   "id": "432016",
-   "name": "Ionic Spark Elise",
+   "id": "432032",
+   "name": "Bodyguard Kennen",
    "tier": "B",
-   "avgPlacement": 4.641,
-   "playRate": 0.08,
-   "games": 845,
+   "avgPlacement": 4.656,
+   "playRate": 0.12,
+   "games": 1589,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 5",
@@ -4439,9 +4469,9 @@
    "id": "432017",
    "name": "Choreographer Garen",
    "tier": "B",
-   "avgPlacement": 4.673,
-   "playRate": 2.02,
-   "games": 22646,
+   "avgPlacement": 4.664,
+   "playRate": 1.86,
+   "games": 25068,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
@@ -4451,45 +4481,21 @@
    "id": "432035",
    "name": "Swiftstriker Renekton",
    "tier": "B",
-   "avgPlacement": 4.682,
-   "playRate": 0.16,
-   "games": 1765,
+   "avgPlacement": 4.669,
+   "playRate": 0.15,
+   "games": 2084,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
    "difficulty": "Easy"
   },
   {
-   "id": "432038",
-   "name": "Frontman Renekton Renata Glasc",
-   "tier": "B",
-   "avgPlacement": 4.691,
-   "playRate": 0.28,
-   "games": 3172,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "lvl 6",
-   "difficulty": "Medium"
-  },
-  {
    "id": "432029",
    "name": "Gu Feng Xayah Wukong Yuumi",
    "tier": "B",
-   "avgPlacement": 4.704,
-   "playRate": 0.66,
-   "games": 7412,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Fast 8",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "432034",
-   "name": "Gu Feng Xayah Jinx",
-   "tier": "C",
-   "avgPlacement": 4.754,
-   "playRate": 0.41,
-   "games": 4589,
+   "avgPlacement": 4.71,
+   "playRate": 0.64,
+   "games": 8662,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
@@ -4498,34 +4504,10 @@
   {
    "id": "432040",
    "name": "Heartsteel Aphelios",
-   "tier": "C",
-   "avgPlacement": 4.761,
-   "playRate": 5.75,
-   "games": 64365,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Fast 9",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "432027",
-   "name": "Pentakill Mordekaiser",
-   "tier": "C",
-   "avgPlacement": 4.792,
-   "playRate": 1.28,
-   "games": 14308,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Fast 8",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "432036",
-   "name": "Prodigy Alune",
-   "tier": "C",
-   "avgPlacement": 4.801,
-   "playRate": 0.18,
-   "games": 2021,
+   "tier": "B",
+   "avgPlacement": 4.736,
+   "playRate": 5.58,
+   "games": 75173,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
@@ -4535,69 +4517,69 @@
    "id": "432023",
    "name": "Ionic Spark Annie",
    "tier": "C",
-   "avgPlacement": 4.801,
+   "avgPlacement": 4.761,
    "playRate": 0.15,
-   "games": 1635,
+   "games": 2026,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
    "difficulty": "Easy"
   },
   {
-   "id": "432024",
-   "name": "Rock Vayne",
+   "id": "432034",
+   "name": "Gu Feng Xayah Jinx",
    "tier": "C",
-   "avgPlacement": 4.824,
-   "playRate": 0.27,
-   "games": 2970,
+   "avgPlacement": 4.762,
+   "playRate": 0.4,
+   "games": 5430,
    "top4Rate": null,
    "winRate": null,
-   "levelling": "Fast 9",
-   "difficulty": "Easy"
+   "levelling": "Fast 8",
+   "difficulty": "Medium"
   },
   {
    "id": "432041",
    "name": "Trickshot Draven Kai'Sa Braum",
    "tier": "C",
-   "avgPlacement": 4.848,
-   "playRate": 0.4,
-   "games": 4534,
+   "avgPlacement": 4.778,
+   "playRate": 0.41,
+   "games": 5587,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
    "difficulty": "Medium"
   },
   {
-   "id": "432028",
-   "name": "Hyperpop Kobuko",
+   "id": "432027",
+   "name": "Pentakill Mordekaiser",
    "tier": "C",
-   "avgPlacement": 4.851,
-   "playRate": 1.46,
-   "games": 16358,
+   "avgPlacement": 4.782,
+   "playRate": 1.25,
+   "games": 16818,
    "top4Rate": null,
    "winRate": null,
-   "levelling": "lvl 5",
+   "levelling": "Fast 8",
    "difficulty": "Easy"
   },
   {
-   "id": "432046",
-   "name": "Jazz Vladimir",
+   "id": "432033",
+   "name": "Frontman Renekton",
    "tier": "C",
-   "avgPlacement": 4.865,
-   "playRate": 2.0,
-   "games": 22422,
+   "avgPlacement": 4.809,
+   "playRate": 0.09,
+   "games": 1222,
    "top4Rate": null,
    "winRate": null,
-   "levelling": "Fast 9",
-   "difficulty": "Hard"
+   "levelling": "lvl 6",
+   "difficulty": "Medium"
   },
   {
    "id": "432019",
    "name": "Juggernaut Olaf",
    "tier": "C",
-   "avgPlacement": 4.869,
+   "avgPlacement": 4.818,
    "playRate": 0.1,
-   "games": 1140,
+   "games": 1345,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 5",
@@ -4607,93 +4589,153 @@
    "id": "432030",
    "name": "Slayer Yone",
    "tier": "C",
-   "avgPlacement": 4.888,
-   "playRate": 0.45,
-   "games": 5067,
+   "avgPlacement": 4.835,
+   "playRate": 0.54,
+   "games": 7319,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 8",
    "difficulty": "Easy"
   },
   {
-   "id": "432021",
-   "name": "Juggernaut Zac",
+   "id": "432046",
+   "name": "Jazz Vladimir",
    "tier": "C",
-   "avgPlacement": 4.904,
-   "playRate": 0.56,
-   "games": 6246,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Fast 8",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "432058",
-   "name": "Jazz Galio",
-   "tier": "D",
-   "avgPlacement": 5.015,
-   "playRate": 0.45,
-   "games": 5078,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "lvl 7",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "432053",
-   "name": "True Damage Yasuo",
-   "tier": "D",
-   "avgPlacement": 5.015,
-   "playRate": 0.63,
-   "games": 7047,
+   "avgPlacement": 4.836,
+   "playRate": 3.38,
+   "games": 45550,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
    "difficulty": "Hard"
   },
   {
-   "id": "432043",
-   "name": "Rock Vayne Swain",
-   "tier": "D",
-   "avgPlacement": 5.017,
-   "playRate": 0.2,
-   "games": 2203,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Fast 9",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "432037",
-   "name": "Beach Pop Zac Graves",
-   "tier": "D",
-   "avgPlacement": 5.042,
-   "playRate": 0.24,
-   "games": 2675,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Fast 9",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "432025",
-   "name": "K/DA Lillia",
-   "tier": "D",
-   "avgPlacement": 5.056,
-   "playRate": 0.06,
-   "games": 684,
+   "id": "432028",
+   "name": "Hyperpop Kobuko",
+   "tier": "C",
+   "avgPlacement": 4.841,
+   "playRate": 1.44,
+   "games": 19417,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 5",
    "difficulty": "Easy"
   },
   {
+   "id": "432036",
+   "name": "Prodigy Alune",
+   "tier": "C",
+   "avgPlacement": 4.849,
+   "playRate": 0.17,
+   "games": 2336,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Standard",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432024",
+   "name": "Rock Vayne",
+   "tier": "C",
+   "avgPlacement": 4.891,
+   "playRate": 0.27,
+   "games": 3646,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Fast 9",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432021",
+   "name": "Juggernaut Zac",
+   "tier": "C",
+   "avgPlacement": 4.908,
+   "playRate": 0.53,
+   "games": 7085,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Fast 8",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432053",
+   "name": "True Damage Yasuo",
+   "tier": "C",
+   "avgPlacement": 4.913,
+   "playRate": 0.62,
+   "games": 8320,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Fast 9",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "432038",
+   "name": "Frontman Renekton Renata Glasc",
+   "tier": "C",
+   "avgPlacement": 4.962,
+   "playRate": 0.2,
+   "games": 2647,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "lvl 6",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "432058",
+   "name": "Jazz Galio",
+   "tier": "D",
+   "avgPlacement": 5.016,
+   "playRate": 0.46,
+   "games": 6190,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "lvl 7",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "432025",
+   "name": "K/DA Lillia",
+   "tier": "D",
+   "avgPlacement": 5.019,
+   "playRate": 0.06,
+   "games": 826,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "lvl 5",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432037",
+   "name": "Beach Pop Zac Graves",
+   "tier": "D",
+   "avgPlacement": 5.086,
+   "playRate": 0.24,
+   "games": 3186,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Fast 9",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432043",
+   "name": "Rock Vayne Swain",
+   "tier": "D",
+   "avgPlacement": 5.113,
+   "playRate": 0.19,
+   "games": 2621,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Fast 9",
+   "difficulty": "Easy"
+  },
+  {
    "id": "432026",
    "name": "Jazz Bard",
    "tier": "D",
-   "avgPlacement": 5.058,
-   "playRate": 0.4,
-   "games": 4499,
+   "avgPlacement": 5.125,
+   "playRate": 0.41,
+   "games": 5469,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
@@ -4703,9 +4745,9 @@
    "id": "432044",
    "name": "K/DA Seraphine Indie",
    "tier": "D",
-   "avgPlacement": 5.166,
-   "playRate": 0.45,
-   "games": 5088,
+   "avgPlacement": 5.162,
+   "playRate": 0.44,
+   "games": 5975,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
@@ -4713,47 +4755,23 @@
   },
   {
    "id": "432061",
-   "name": "Swiftstriker Zeri",
+   "name": "Swiftstriker Dr. Mundo",
    "tier": "D",
-   "avgPlacement": 5.191,
-   "playRate": 2.42,
-   "games": 27097,
+   "avgPlacement": 5.192,
+   "playRate": 2.34,
+   "games": 31578,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
    "difficulty": "Hard"
   },
   {
-   "id": "432054",
-   "name": "Bodyguard Jax Leona",
-   "tier": "D",
-   "avgPlacement": 5.294,
-   "playRate": 0.09,
-   "games": 957,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "lvl 6",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "432052",
-   "name": "Renegade Graves",
-   "tier": "D",
-   "avgPlacement": 5.314,
-   "playRate": 0.06,
-   "games": 720,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Standard",
-   "difficulty": "Easy"
-  },
-  {
    "id": "432050",
    "name": "Frontman Ashe",
    "tier": "D",
-   "avgPlacement": 5.318,
-   "playRate": 0.1,
-   "games": 1094,
+   "avgPlacement": 5.359,
+   "playRate": 0.09,
+   "games": 1241,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
@@ -4763,45 +4781,45 @@
    "id": "432059",
    "name": "Arcanist Mel",
    "tier": "D",
-   "avgPlacement": 5.335,
-   "playRate": 0.34,
-   "games": 3792,
+   "avgPlacement": 5.364,
+   "playRate": 0.33,
+   "games": 4489,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
    "difficulty": "Easy"
   },
   {
-   "id": "432039",
-   "name": "Bodyguard Renata Glasc",
+   "id": "432052",
+   "name": "Renegade Aurora",
    "tier": "D",
-   "avgPlacement": 5.436,
-   "playRate": 0.08,
-   "games": 909,
+   "avgPlacement": 5.39,
+   "playRate": 0.06,
+   "games": 861,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Standard",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432054",
+   "name": "Bodyguard Jax Leona",
+   "tier": "D",
+   "avgPlacement": 5.474,
+   "playRate": 0.09,
+   "games": 1154,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
    "difficulty": "Easy"
   },
   {
-   "id": "432049",
-   "name": "Prodigy Malzahar Ekko",
-   "tier": "D",
-   "avgPlacement": 5.477,
-   "playRate": 0.15,
-   "games": 1705,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "lvl 7",
-   "difficulty": "Easy"
-  },
-  {
    "id": "432051",
    "name": "Heartsteel Ezreal",
    "tier": "D",
-   "avgPlacement": 5.531,
-   "playRate": 0.14,
-   "games": 1529,
+   "avgPlacement": 5.483,
+   "playRate": 0.13,
+   "games": 1810,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
@@ -4811,21 +4829,57 @@
    "id": "432048",
    "name": "Choreographer Syndra",
    "tier": "D",
-   "avgPlacement": 5.541,
+   "avgPlacement": 5.487,
    "playRate": 0.1,
-   "games": 1123,
+   "games": 1335,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 7",
    "difficulty": "Easy"
   },
   {
+   "id": "432049",
+   "name": "Prodigy Malzahar Ekko",
+   "tier": "D",
+   "avgPlacement": 5.492,
+   "playRate": 0.15,
+   "games": 1987,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "lvl 7",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432039",
+   "name": "Bodyguard Renata Glasc",
+   "tier": "D",
+   "avgPlacement": 5.568,
+   "playRate": 0.08,
+   "games": 1033,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "lvl 6",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "432060",
+   "name": "K/DA Leona",
+   "tier": "D",
+   "avgPlacement": 5.626,
+   "playRate": 0.12,
+   "games": 1619,
+   "top4Rate": null,
+   "winRate": null,
+   "levelling": "Standard",
+   "difficulty": "Easy"
+  },
+  {
    "id": "432055",
    "name": "Classical Thresh Jhin",
    "tier": "D",
-   "avgPlacement": 5.612,
-   "playRate": 0.16,
-   "games": 1785,
+   "avgPlacement": 5.636,
+   "playRate": 0.15,
+   "games": 2084,
    "top4Rate": null,
    "winRate": null,
    "levelling": "Fast 9",
@@ -4835,33 +4889,21 @@
    "id": "432056",
    "name": "True Damage Yasuo Akali",
    "tier": "D",
-   "avgPlacement": 5.618,
+   "avgPlacement": 5.639,
    "playRate": 0.23,
-   "games": 2597,
+   "games": 3060,
    "top4Rate": null,
    "winRate": null,
-   "levelling": "Fast 9",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "432060",
-   "name": "K/DA Leona",
-   "tier": "D",
-   "avgPlacement": 5.641,
-   "playRate": 0.12,
-   "games": 1397,
-   "top4Rate": null,
-   "winRate": null,
-   "levelling": "Standard",
+   "levelling": "Fast 8",
    "difficulty": "Easy"
   },
   {
    "id": "432057",
    "name": "Juggernaut Karthus",
    "tier": "D",
-   "avgPlacement": 5.66,
-   "playRate": 0.15,
-   "games": 1660,
+   "avgPlacement": 5.659,
+   "playRate": 0.14,
+   "games": 1927,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
@@ -4871,9 +4913,9 @@
    "id": "432047",
    "name": "Beach Pop Ashe",
    "tier": "D",
-   "avgPlacement": 5.993,
-   "playRate": 0.04,
-   "games": 404,
+   "avgPlacement": 6.002,
+   "playRate": 0.03,
+   "games": 471,
    "top4Rate": null,
    "winRate": null,
    "levelling": "lvl 6",
@@ -4881,14 +4923,14 @@
   },
   {
    "id": "432062",
-   "name": "Illbeats Illaoi",
+   "name": "Frontman Illaoi",
    "tier": "D",
-   "avgPlacement": 6.042,
+   "avgPlacement": 6.041,
    "playRate": 0.08,
-   "games": 940,
+   "games": 1141,
    "top4Rate": null,
    "winRate": null,
-   "levelling": "Fast 9",
+   "levelling": "lvl 6",
    "difficulty": "Easy"
   }
  ]
